@@ -1,0 +1,4 @@
+*
+!formznab/*.py
+!pyproject.toml
+!uv.lock

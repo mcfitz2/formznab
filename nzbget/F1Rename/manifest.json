@@ -1,0 +1,21 @@
+{
+  "main": "main.py",
+  "name": "F1Rename",
+  "homepage": "https://github.com/mcfitz2/formznab",
+  "kind": "POST-PROCESSING",
+  "displayName": "F1 Rename",
+  "version": "1.0.0",
+  "author": "mcfitz2",
+  "license": "MIT",
+  "about": "Prefixes formznab downloads with their Formula 1 SxxEyy so Sonarr can import them.",
+  "description": [
+    "Sonarr trusts the video file name over the job name. Without the prefix it misreads the original F1 name and the import stalls."
+  ],
+  "queueEvents": "",
+  "requirements": ["Python 3"],
+  "options": [],
+  "commands": [],
+  "sections": [],
+  "taskTime": ""
+}
+
